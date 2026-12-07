@@ -752,7 +752,7 @@ body.dev .ruler{display:block}
               <span class="ix-name">Synthetic Health-Register Timelines</span>
               <span class="ix-go mono">Read ↗</span>
             </span>
-            <span class="ix-lede">A generative transformer that learns complete patient histories from linked national health registers, inside a statistics office's secure research environment, and writes out synthetic people in the exact layout of the original fourteen source tables.</span>
+            <span class="ix-lede">A generative transformer that learns complete patient histories from linked national health registers, inside a statistics office's secure research environment, and writes out new, synthetic people whose lives follow the same patterns: which diagnoses come, in what order, at which kinds of institution, how far apart, and how a history ends.</span>
             <ul class="ix-tags"><li>PyTorch</li><li>Time-aware GPT</li><li>Constrained decoding</li><li>Synthetic health records</li><li>Membership inference · Anonymeter</li><li>DP-SGD</li><li>GDPR</li></ul>
           </button></li>
           <li><button class="ix-row" data-s="0" data-c="1">
@@ -1012,7 +1012,7 @@ const CONTENT = {
         { title:'Synthetic Health-Register Timelines',
           tags:['PyTorch','Time-aware GPT','Constrained decoding','Synthetic health records',
                 'Membership inference · Anonymeter','DP-SGD','GDPR'],
-          body:`A generative transformer that learns complete patient histories from linked national health registers, inside a statistics office's secure research environment, and writes out synthetic people in the exact layout of the original fourteen source tables. Analysts can then build and debug their pipelines outside the locked environment and run them once, unchanged, on the real data inside.
+          body:`A generative transformer that learns complete patient histories from linked national health registers, inside a statistics office's secure research environment, and writes out new, synthetic people whose lives follow the same patterns: which diagnoses come, in what order, at which kinds of institution, how far apart, and how a history ends. Every synthetic person is written back in the exact layout of the original fourteen source tables, so the output is a dataset rather than a model to query. Synthetic people can also be lined up on a shared event, such as a diagnosis or an accident, and followed forward from it, which is one of the ways the output is checked against the real registers.
 
 Each person is one sequence of tokens: a header, dated encounters, periods that open and close, and an end. Most of the gains came from that representation, not from model size. Time is written as gaps, a period closes with a single token instead of repeating its code, and every attention layer knows the number of days between any two events, so "the last chemotherapy was twelve days ago" is something the model looks up rather than calculates. Generation is restricted by the same grammar that decodes it, plus rules mined from the data that hold without exception, so every synthetic person comes out as valid rows: nothing after death, no event before birth. The bugs that mattered most never showed up in the loss curves, like a spike of events at the edge of the observation window. They only appeared when I plotted the output.
 
@@ -1250,7 +1250,7 @@ const JA = {
           title:'保健レジスターの合成タイムライン',
           tags:['PyTorch','時間を考慮した GPT','制約付きデコーディング','合成医療データ',
                 'メンバーシップ推論・Anonymeter','DP-SGD','GDPR'],
-          body:`連結された国の保健レジスターから患者の生涯にわたる履歴を学習し、元の 14 のソーステーブルとまったく同じ形式で合成の人物を書き出す生成 Transformer。学習は統計機関の安全な研究環境の中で行う。分析者は閉じた環境の外でパイプラインを組み立ててデバッグし、中の実データでは変更なしに一度走らせるだけで済む。
+          body:`連結された国の保健レジスターから患者の生涯にわたる履歴を学習し、同じパターンで生きる新しい合成の人物を書き出す生成 Transformer。学習は統計機関の安全な研究環境の中で行う。どの診断が、どの順序で、どの種類の機関で、どれだけの間隔で現れ、履歴がどう終わるか。合成された人物はすべて元の 14 のソーステーブルとまったく同じ形式で書き戻されるので、出力は問い合わせるモデルではなくデータセットになる。合成の人物を診断や事故といった共通の出来事でそろえ、そこから先を追うこともでき、それは出力を実際のレジスターと照らし合わせる方法のひとつにもなっている。
 
 一人ひとりが一本のトークン列になる。ヘッダー、日付つきの受診、開いて閉じる期間、そして終わり。改善の大半はモデルの大きさではなく、この表現から来た。時間は間隔として書き、期間はコードを繰り返さずに一つのトークンで閉じ、すべての注意層が任意の二つの出来事のあいだの日数を知っている。だから「最後の化学療法は 12 日前」は、モデルにとって計算ではなく参照になる。生成は、復号に使うのと同じ文法と、データから掘り出した例外のない規則で制約されるので、合成された人物はすべて有効な行になる。死亡のあとには何も起きず、出生前の出来事もない。いちばん重要なバグ、たとえば観察期間の端で出来事が急増する現象は、損失曲線には一度も現れなかった。出力をプロットしてはじめて見えた。
 
