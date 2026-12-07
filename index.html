@@ -118,6 +118,11 @@ a{color:inherit}
 .m-rows dd{color:#FFFFFF}
 .m-rows a{text-decoration:none;border-bottom:1px solid rgba(255,255,255,.28);padding-bottom:.05rem}
 .m-rows a:hover{border-color:#FFFFFF}
+.m-job{
+  font:inherit;letter-spacing:inherit;color:inherit;background:none;border:0;padding:0 0 .05rem;
+  border-bottom:1px solid rgba(255,255,255,.28);cursor:pointer;text-align:left;
+}
+.m-job:hover,.m-job:focus-visible{border-color:#FFFFFF}
 .m-foot{color:rgba(255,255,255,.45);letter-spacing:.18em;text-transform:uppercase}
 
 .hanko{
@@ -736,40 +741,16 @@ body.dev .ruler{display:block}
   <div class="hero-left">
     <div class="meta" id="meta"><!--pre:meta--><div class="m-name">Gabriel Sejr Hornstrup</div>
      <div class="m-rule"></div>
-     <dl class="m-rows"><dt>Role</dt><dd>AI Engineer, NHG</dd><dt>Study</dt><dd>BSc AI &amp; Data, DTU (June 2027)</dd><dt>Speaks</dt><dd>Danish · English · Japanese (N2)</dd><dt>Base</dt><dd>Helsingør, Denmark</dd><dt>Interests</dt><dd>Robot vision · Machine learning</dd></dl><!--/pre--></div>
+     <dl class="m-rows"><dt>Role</dt><dd><button type="button" class="m-job" data-job="">AI Engineer, NHG ↗</button></dd><dt>Study</dt><dd>BSc AI &amp; Data, DTU (June 2027)</dd><dt>Speaks</dt><dd>Danish · English · Japanese (N2)</dd><dt>Base</dt><dd>Helsingør, Denmark</dd><dt>Interests</dt><dd>Robot vision · Machine learning</dd></dl><!--/pre--></div>
 
     <!-- the portfolio itself: one line per project, with a floating
          mark beside it rather than a scrollbar -->
     <div class="column">
       <section class="index" id="index"><!--pre:index--><div class="ix-col">
     <div class="ix-group" data-accent="ai">
-      <div class="ix-head mono"><b>Work</b><span>Now / At NHG</span></div>
-      <p class="ix-intro">First AI engineer in the Danish office of Nordic Healthcare Group, the largest Nordic advisory firm focused entirely on health and social care. I find the problems worth solving and build the solutions, alongside my degree. Since November 2026.</p>
-      <ul class="ix-list">
-          <li><button class="ix-row" data-s="0" data-c="0">
-            <span class="ix-line">
-              <span class="ix-num">01</span>
-              <span class="ix-name">Synthetic Health-Register Timelines</span>
-              <span class="ix-go mono">Read ↗</span>
-            </span>
-            <span class="ix-lede">A generative transformer that learns complete patient histories from linked national health registers, inside a statistics office's secure research environment, and writes out new, synthetic people whose lives follow the same patterns: which diagnoses come, in what order, at which kinds of institution, how far apart, and how a history ends.</span>
-            <ul class="ix-tags"><li>PyTorch</li><li>Time-aware GPT</li><li>Constrained decoding</li><li>Synthetic health records</li><li>Membership inference · Anonymeter</li><li>DP-SGD</li><li>GDPR</li></ul>
-          </button></li>
-          <li><button class="ix-row" data-s="0" data-c="1">
-            <span class="ix-line">
-              <span class="ix-num">02</span>
-              <span class="ix-name">Natural-Language Cohort Filters</span>
-              <span class="ix-go mono">Read ↗</span>
-            </span>
-            <span class="ix-lede">Fine-tuning an open-weight language model for NHG's analytics product, so that an analyst can describe a patient cohort in plain language instead of building it from logic filters by hand.</span>
-            <ul class="ix-tags"><li>LLM fine-tuning</li><li>Open-weight model</li><li>Text to structured filters</li><li>Healthcare analytics</li><li>In progress</li></ul>
-          </button></li>
-      </ul>
-    </div>
-    <div class="ix-group" data-accent="ai">
       <div class="ix-head mono"><b>Tech</b><span>01 / What I build</span></div>
       <ul class="ix-list">
-          <li><button class="ix-row" data-s="1" data-c="0">
+          <li><button class="ix-row" data-s="0" data-c="0">
             <span class="ix-line">
               <span class="ix-num">01</span>
               <span class="ix-name">Roughness of the Greenland Ice Sheet, Between Satellite Tracks</span>
@@ -778,45 +759,54 @@ body.dev .ruler{display:block}
             <span class="ix-lede">My bachelor thesis, in progress across DTU Space and DTU Compute: a convolutional network that estimates how rough the surface of the Greenland ice sheet is in the places a satellite has not measured.</span>
             <ul class="ix-tags"><li>PyTorch</li><li>CNN regression</li><li>ICESat-2 laser altimetry</li><li>z0m · aerodynamic roughness</li><li>RACMO benchmark</li><li>Domain shift</li><li>Bachelor thesis · in progress</li></ul>
           </button></li>
-          <li><button class="ix-row" data-s="1" data-c="1">
+          <li><button class="ix-row" data-s="0" data-c="1">
             <span class="ix-line">
               <span class="ix-num">02</span>
+              <span class="ix-name">Synthetic Health-Register Timelines</span>
+              <span class="ix-go mono">Read ↗</span>
+            </span>
+            <span class="ix-lede">A generative transformer that learns complete patient histories from linked national health registers, inside a statistics office's secure research environment, and writes out new, synthetic people whose lives follow the same patterns: which diagnoses come, in what order, at which kinds of institution, how far apart, and how a history ends.</span>
+            <ul class="ix-tags"><li>PyTorch</li><li>Time-aware GPT</li><li>Constrained decoding</li><li>Synthetic health records</li><li>Membership inference · Anonymeter</li><li>DP-SGD</li><li>GDPR</li><li>At NHG · 2026</li></ul>
+          </button></li>
+          <li><button class="ix-row" data-s="0" data-c="2">
+            <span class="ix-line">
+              <span class="ix-num">03</span>
               <span class="ix-name">Adversarial Attacks on Image Classifiers</span>
               <span class="ix-go mono">Read ↗</span>
             </span>
             <span class="ix-lede">Three ways to fool an image classifier, measured on how much accuracy they destroy, how visible the damage is, and whether it carries to a network they were not built for.</span>
             <ul class="ix-tags"><li>PyTorch</li><li>ResNet-50 · VGG-16</li><li>FGSM · PGD · C&amp;W</li><li>Metric design (TCRR)</li><li>SSIM / L₂ evaluation</li><li>HPC batch jobs (LSF)</li></ul>
           </button></li>
-          <li><button class="ix-row" data-s="1" data-c="2">
+          <li><button class="ix-row" data-s="0" data-c="3">
             <span class="ix-line">
-              <span class="ix-num">03</span>
+              <span class="ix-num">04</span>
               <span class="ix-name">Melanoma Classification from Skin Photographs</span>
               <span class="ix-go mono">Read ↗</span>
             </span>
             <span class="ix-lede">Building and training a convolutional network from scratch to sort photographs of skin lesions into benign and malignant, then measuring it against the published performance of dermatologists on the same task.</span>
             <ul class="ix-tags"><li>PyTorch</li><li>CNN from scratch</li><li>Class imbalance</li><li>Recall vs specificity</li><li>Medical imaging</li><li>CUDA training</li></ul>
           </button></li>
-          <li><button class="ix-row" data-s="1" data-c="3">
+          <li><button class="ix-row" data-s="0" data-c="4">
             <span class="ix-line">
-              <span class="ix-num">04</span>
+              <span class="ix-num">05</span>
               <span class="ix-name">KAIWA-LOG</span>
               <span class="ix-go mono">Read ↗</span>
             </span>
             <span class="ix-lede">A local pipeline that turns a recording of a real Japanese conversation into a verified transcript, a personal language database and one round of written feedback.</span>
             <ul class="ix-tags"><li>Python</li><li>WhisperX · pyannote</li><li>SQLite + migrations</li><li>Anthropic API (caching, batching)</li><li>fugashi / UniDic</li><li>Local-first design</li></ul>
           </button></li>
-          <li><button class="ix-row" data-s="1" data-c="4">
+          <li><button class="ix-row" data-s="0" data-c="5">
             <span class="ix-line">
-              <span class="ix-num">05</span>
+              <span class="ix-num">06</span>
               <span class="ix-name">Statistical Evaluation of LLMs</span>
               <span class="ix-go mono">Read ↗</span>
             </span>
             <span class="ix-lede">Testing whether GPT-4, GPT-4o and Microsoft Copilot differ measurably in mathematical and logical ability.</span>
             <ul class="ix-tags"><li>Python</li><li>Experiment design</li><li>Cochran's Q · McNemar</li><li>Binomial confidence intervals</li><li>LLM evaluation</li><li>Prompt protocol</li></ul>
           </button></li>
-          <li><button class="ix-row" data-s="1" data-c="5">
+          <li><button class="ix-row" data-s="0" data-c="6">
             <span class="ix-line">
-              <span class="ix-num">06</span>
+              <span class="ix-num">07</span>
               <span class="ix-name">UX Design and Testing</span>
               <span class="ix-go mono">Read ↗</span>
             </span>
@@ -828,7 +818,7 @@ body.dev .ruler{display:block}
     <div class="ix-group" data-accent="shu">
       <div class="ix-head mono"><b>日本 JAPAN</b><span>02 / The other half</span></div>
       <ul class="ix-list">
-          <li><button class="ix-row" data-s="2" data-c="0">
+          <li><button class="ix-row" data-s="1" data-c="0">
             <span class="ix-line">
               <span class="ix-num">01</span>
               <span class="ix-name">Founding the Japanese Danish Club</span>
@@ -837,7 +827,7 @@ body.dev .ruler{display:block}
             <span class="ix-lede">A weekly club in Copenhagen for people learning Japanese, founded in February 2024 and run by me ever since.</span>
             <ul class="ix-tags"><li>Community building</li><li>Running a group</li><li>Event organising</li><li>Cultural exchange</li><li>Founded February 2024</li></ul>
           </button></li>
-          <li><button class="ix-row" data-s="2" data-c="1">
+          <li><button class="ix-row" data-s="1" data-c="1">
             <span class="ix-line">
               <span class="ix-num">02</span>
               <span class="ix-name">Namahage at the Sedo Matsuri</span>
@@ -846,7 +836,7 @@ body.dev .ruler{display:block}
             <span class="ix-lede">Taking part in the Namahage Sedo Matsuri in Oga, Akita, in February 2026, in the mask and straw of the namahage.</span>
             <ul class="ix-tags"><li>Akita</li><li>なまはげ / Namahage</li><li>秋田弁 / Akita dialect</li><li>Folk tradition</li><li>NHK · Akita Shinbun</li><li>February 2026</li></ul>
           </button></li>
-          <li><button class="ix-row" data-s="2" data-c="2">
+          <li><button class="ix-row" data-s="1" data-c="2">
             <span class="ix-line">
               <span class="ix-num">03</span>
               <span class="ix-name">The University Calligraphy Club</span>
@@ -855,7 +845,7 @@ body.dev .ruler{display:block}
             <span class="ix-lede">Joining the calligraphy club at Tokai University as its only non-Japanese member, and performing with them twice.</span>
             <ul class="ix-tags"><li>書道 / Shodō</li><li>Tokai University</li><li>Live performance</li><li>建学祭 · UNESCO event</li><li>Kanji history</li></ul>
           </button></li>
-          <li><button class="ix-row" data-s="2" data-c="3">
+          <li><button class="ix-row" data-s="1" data-c="3">
             <span class="ix-line">
               <span class="ix-num">04</span>
               <span class="ix-name">Recognising Kanji Across Calligraphic Scripts</span>
@@ -864,7 +854,7 @@ body.dev .ruler{display:block}
             <span class="ix-lede">A model that recognises Chinese and Japanese characters across the calligraphic scripts, cursive included, built for calligraphers in the middle of drafting a work.</span>
             <ul class="ix-tags"><li>Computer vision</li><li>CJK character recognition</li><li>草書 / Cursive script</li><li>On-device ML</li><li>In progress</li></ul>
           </button></li>
-          <li><button class="ix-row" data-s="2" data-c="4">
+          <li><button class="ix-row" data-s="1" data-c="4">
             <span class="ix-line">
               <span class="ix-num">05</span>
               <span class="ix-name">Half a Year with a Japanese Family</span>
@@ -873,7 +863,7 @@ body.dev .ruler{display:block}
             <span class="ix-lede">I lived with a family of five for half a year, in a house that ran in Japanese.</span>
             <ul class="ix-tags"><li>Homestay</li><li>Everyday Japanese</li><li>After-school club</li><li>Working above my level</li></ul>
           </button></li>
-          <li><button class="ix-row" data-s="2" data-c="5">
+          <li><button class="ix-row" data-s="1" data-c="5">
             <span class="ix-line">
               <span class="ix-num">06</span>
               <span class="ix-name">Sakura Festival, Copenhagen</span>
@@ -882,7 +872,7 @@ body.dev .ruler{display:block}
             <span class="ix-lede">Volunteering at the Copenhagen sakura festival in 2025 and again in 2026, on the information tent and the stalls.</span>
             <ul class="ix-tags"><li>Volunteering</li><li>Copenhagen</li><li>2025 · 2026</li><li>Sakura Festival</li></ul>
           </button></li>
-          <li><button class="ix-row" data-s="2" data-c="6">
+          <li><button class="ix-row" data-s="1" data-c="6">
             <span class="ix-line">
               <span class="ix-num">07</span>
               <span class="ix-name">Bosei and Tokai</span>
@@ -993,7 +983,7 @@ const CONTENT = {
   hero: {
     name: 'Gabriel Sejr Hornstrup',
     rows: [
-      ['Role',   'AI Engineer, NHG'],
+      ['Role',   '<button type="button" class="m-job" data-job>AI Engineer, NHG ↗</button>'],
       ['Study',  'BSc AI &amp; Data, DTU (June 2027)'],
       ['Speaks', 'Danish · English · Japanese (N2)'],
       ['Base',   'Helsingør, Denmark'],
@@ -1002,29 +992,21 @@ const CONTENT = {
     foot: ''
   },
 
+  /* the job: opened from the Role row in the header, in the same sheet
+     a project opens in, so the list itself stays projects only */
+  job: {
+    rail:'Work',
+    title:'AI Engineer at NHG',
+    tags:['Since November 2026','Nordic Healthcare Group','First AI engineer, Danish office',
+          'LLM fine-tuning','Synthetic data'],
+    body:`The first AI engineer in the Danish office of Nordic Healthcare Group (NHG), the largest Nordic advisory firm focused entirely on health and social care, since November 2026 and alongside my degree. Nobody hands the first AI engineer a specification. The work starts with finding where AI would actually help, in problems I come across in the firm or in loose descriptions from colleagues, and turning them into something that can be built.
+
+One of them is in NHG's own analytics product, where defining a patient cohort meant stacking logic filters by hand. I am fine-tuning an open-weight language model so that an analyst can describe the cohort in plain language and the model turns it into the same filter logic. It is not distilled into a smaller copy of itself but trained further, so that it stops being a general language model and does one narrow job reliably. The hard part is not getting an answer but getting the right one: a cohort that looks plausible and is quietly wrong is worse than one that fails to build at all.
+
+The larger project, synthetic health-register timelines, has its own entry under Tech.`
+  },
+
   sections: [
-    {
-      accent:'ai', rail:'Work', col:0,
-      label:'Now / At NHG',
-      intro:'First AI engineer in the Danish office of Nordic Healthcare Group, the largest Nordic advisory firm focused entirely on health and social care. I find the problems worth solving and build the solutions, alongside my degree. Since November 2026.',
-      swatches:['#8FA5D2','#6C82B8'],
-      cards:[
-        { title:'Synthetic Health-Register Timelines',
-          tags:['PyTorch','Time-aware GPT','Constrained decoding','Synthetic health records',
-                'Membership inference · Anonymeter','DP-SGD','GDPR'],
-          body:`A generative transformer that learns complete patient histories from linked national health registers, inside a statistics office's secure research environment, and writes out new, synthetic people whose lives follow the same patterns: which diagnoses come, in what order, at which kinds of institution, how far apart, and how a history ends. Every synthetic person is written back in the exact layout of the original fourteen source tables, so the output is a dataset rather than a model to query. Synthetic people can also be lined up on a shared event, such as a diagnosis or an accident, and followed forward from it, which is one of the ways the output is checked against the real registers.
-
-Each person is one sequence of tokens: a header, dated encounters, periods that open and close, and an end. Most of the gains came from that representation, not from model size. Time is written as gaps, a period closes with a single token instead of repeating its code, and every attention layer knows the number of days between any two events, so "the last chemotherapy was twelve days ago" is something the model looks up rather than calculates. Generation is restricted by the same grammar that decodes it, plus rules mined from the data that hold without exception, so every synthetic person comes out as valid rows: nothing after death, no event before birth. The bugs that mattered most never showed up in the loss curves, like a spike of events at the edge of the observation window. They only appeared when I plotted the output.
-
-Synthetic does not mean anonymous, since a generative model can memorise real people. So the pipeline attacks its own output before release is even considered: exact-copy checks, membership inference against the model's loss, nearest-neighbour distances compared with a holdout set, Anonymeter-style singling-out, linkage and inference attacks, and planted trap records to see whether they leak. It can also train with differential privacy, clipped per person. Only aggregate reports leave the environment, model checkpoints are treated as personal data, and release is a decision made with the data owner, not something a script does.` },
-        { title:'Natural-Language Cohort Filters',
-          tags:['LLM fine-tuning','Open-weight model','Text to structured filters',
-                'Healthcare analytics','In progress'],
-          body:`Fine-tuning an open-weight language model for NHG's analytics product, so that an analyst can describe a patient cohort in plain language instead of building it from logic filters by hand. The model turns the description into the same filter logic the manual interface produces.
-
-It is not distilled into a smaller copy of itself. It is trained further, so that it stops being a general language model and does one narrow job reliably. The hard part is not getting an answer but getting the right one: a cohort that looks plausible and is quietly wrong is worse than one that fails to build at all.` }
-      ]
-    },
     {
       accent:'ai', rail:'Tech', col:0,
       label:'01 / What I build',
@@ -1046,6 +1028,14 @@ It is not distilled into a smaller copy of itself. It is trained further, so tha
 ICESat-2 measures it along the tracks of its laser altimeter, which are narrow lines with wide gaps between them. The network learns how the roughness on those tracks relates to the data around them and fills in the gaps. The result is benchmarked against the roughness map from RACMO, the regional climate model, so the question is not only whether it works but whether it adds anything to what already exists.
 
 The harder test is transfer. The model is trained on the K-transect in west Greenland, one of the longest-running measurement lines on the ice sheet, and the second stage asks it to work near Thule in the far northwest, where the surface, the climate and the data all differ. A model that only works where it was trained is a lookup table, so how much it degrades under that domain shift is the result I care about most.` },
+        { title:'Synthetic Health-Register Timelines',
+          tags:['PyTorch','Time-aware GPT','Constrained decoding','Synthetic health records',
+                'Membership inference · Anonymeter','DP-SGD','GDPR','At NHG · 2026'],
+          body:`A generative transformer that learns complete patient histories from linked national health registers, inside a statistics office's secure research environment, and writes out new, synthetic people whose lives follow the same patterns: which diagnoses come, in what order, at which kinds of institution, how far apart, and how a history ends. Every synthetic person is written back in the exact layout of the original fourteen source tables, so the output is a dataset rather than a model to query. Synthetic people can also be lined up on a shared event, such as a diagnosis or an accident, and followed forward from it, which is one of the ways the output is checked against the real registers.
+
+Each person is one sequence of tokens: a header, dated encounters, periods that open and close, and an end. Most of the gains came from that representation, not from model size. Time is written as gaps, a period closes with a single token instead of repeating its code, and every attention layer knows the number of days between any two events, so "the last chemotherapy was twelve days ago" is something the model looks up rather than calculates. Generation is restricted by the same grammar that decodes it, plus rules mined from the data that hold without exception, so every synthetic person comes out as valid rows: nothing after death, no event before birth. The bugs that mattered most never showed up in the loss curves, like a spike of events at the edge of the observation window. They only appeared when I plotted the output.
+
+Synthetic does not mean anonymous, since a generative model can memorise real people. So the pipeline attacks its own output before release is even considered: exact-copy checks, membership inference against the model's loss, nearest-neighbour distances compared with a holdout set, Anonymeter-style singling-out, linkage and inference attacks, and planted trap records to see whether they leak. It can also train with differential privacy, clipped per person. Only aggregate reports leave the environment, model checkpoints are treated as personal data, and release is a decision made with the data owner, not something a script does.` },
         { title:'Adversarial Attacks on Image Classifiers',
           mid:'photos/adversarial-example.webp',
           alt:'A photograph of pelicans classified as pelican with 99.99% confidence, plus the perturbation shown at ten times strength, giving an image that looks identical and is classified as lizard with 90.70% confidence.',
@@ -1232,7 +1222,7 @@ const JA = {
 
   hero: {
     rows: [
-      ['職種', 'AI エンジニア（NHG）'],
+      ['職種', '<button type="button" class="m-job" data-job>AI エンジニア（NHG）↗</button>'],
       ['学業', 'DTU AI・データ学士（2027 年卒業予定）'],
       ['言語', 'デンマーク語・英語・日本語（N2）'],
       ['拠点', 'デンマーク・ヘルシンオア'],
@@ -1240,32 +1230,19 @@ const JA = {
     ]
   },
 
+  job: {
+    rail:'仕事',
+    title:'NHG の AI エンジニア',
+    tags:['2026 年 11 月から','Nordic Healthcare Group','デンマーク拠点初の AI エンジニア',
+          'LLM のファインチューニング','合成データ'],
+    body:`北欧全域で保健・社会福祉に特化した最大のアドバイザリー企業 Nordic Healthcare Group（NHG）のデンマーク拠点で、2026 年 11 月から学業と並行して、初めての AI エンジニアを務めている。初めての AI エンジニアに仕様書を渡してくれる人はいない。仕事は、社内で出会った課題や同僚からの漠然とした相談の中から AI が本当に役立つ場所を見つけ、それを作れる形にするところから始まる。
+
+そのひとつが NHG 自身の分析製品で、患者コホートを定義するには論理フィルタを手で積み上げる必要があった。そこでオープンウェイトの言語モデルをファインチューニングし、分析者がコホートを普通の言葉で説明すれば、モデルが同じフィルタのロジックに変換するようにしている。小さな複製に蒸留するのではなく、追加で学習させることで、汎用の言語モデルから一つの狭い仕事を確実にこなすモデルへと作り変える。難しいのは答えを出すことではなく、正しい答えを出すことだ。もっともらしく見えて静かに間違っているコホートは、作れずに失敗するコホートより悪い。
+
+より大きなプロジェクトである保健レジスターの合成タイムラインは、「技術」の項目にある。`
+  },
+
   sections: [
-    {
-      rail:'仕事',
-      label:'現在 / NHG にて',
-      intro:'Nordic Healthcare Group（NHG）デンマーク拠点の、初めての AI エンジニア。NHG は北欧全域で保健・社会福祉に特化した最大のアドバイザリー企業である。解くべき課題を自分で見つけ、解決策を作っている。2026 年 11 月から、学業と並行して。',
-      cards:[
-        {
-          title:'保健レジスターの合成タイムライン',
-          tags:['PyTorch','時間を考慮した GPT','制約付きデコーディング','合成医療データ',
-                'メンバーシップ推論・Anonymeter','DP-SGD','GDPR'],
-          body:`連結された国の保健レジスターから患者の生涯にわたる履歴を学習し、同じパターンで生きる新しい合成の人物を書き出す生成 Transformer。学習は統計機関の安全な研究環境の中で行う。どの診断が、どの順序で、どの種類の機関で、どれだけの間隔で現れ、履歴がどう終わるか。合成された人物はすべて元の 14 のソーステーブルとまったく同じ形式で書き戻されるので、出力は問い合わせるモデルではなくデータセットになる。合成の人物を診断や事故といった共通の出来事でそろえ、そこから先を追うこともでき、それは出力を実際のレジスターと照らし合わせる方法のひとつにもなっている。
-
-一人ひとりが一本のトークン列になる。ヘッダー、日付つきの受診、開いて閉じる期間、そして終わり。改善の大半はモデルの大きさではなく、この表現から来た。時間は間隔として書き、期間はコードを繰り返さずに一つのトークンで閉じ、すべての注意層が任意の二つの出来事のあいだの日数を知っている。だから「最後の化学療法は 12 日前」は、モデルにとって計算ではなく参照になる。生成は、復号に使うのと同じ文法と、データから掘り出した例外のない規則で制約されるので、合成された人物はすべて有効な行になる。死亡のあとには何も起きず、出生前の出来事もない。いちばん重要なバグ、たとえば観察期間の端で出来事が急増する現象は、損失曲線には一度も現れなかった。出力をプロットしてはじめて見えた。
-
-合成データは匿名データと同じではない。生成モデルは実在の人を記憶しうるからである。そこでパイプラインは、公開を検討する前に自分の出力を攻撃する。完全一致の検出、モデルの損失に対するメンバーシップ推論、ホールドアウトとの最近傍距離の比較、Anonymeter 型の特定・連結・推論攻撃、そして仕込んだ罠のレコードが漏れるかどうかの確認。人単位でクリッピングした差分プライバシーでの学習も選べる。環境の外に出るのは集計レポートだけで、モデルのチェックポイントは個人データとして扱う。公開はスクリプトが決めるのではなく、データ所有者との判断で決まる。`
-        },
-        {
-          title:'自然言語によるコホート抽出',
-          tags:['LLM のファインチューニング','オープンウェイトモデル','テキストから構造化フィルタへ',
-                'ヘルスケア分析','進行中'],
-          body:`NHG の分析製品のために、オープンウェイトの言語モデルをファインチューニングしている。分析者は論理フィルタを手で積み上げる代わりに、患者コホートを普通の言葉で説明すればよい。モデルはその説明を、手作業のインターフェースが作っていたのと同じフィルタのロジックに変換する。
-
-小さな複製に蒸留するのではなく、追加で学習させることで、汎用の言語モデルから一つの狭い仕事を確実にこなすモデルへと作り変える。難しいのは答えを出すことではなく、正しい答えを出すことだ。もっともらしく見えて静かに間違っているコホートは、作れずに失敗するコホートより悪い。`
-        }
-      ]
-    },
     {
       rail:'技術',
       label:'01 / つくっているもの',
@@ -1279,6 +1256,16 @@ const JA = {
 ICESat-2 はレーザー高度計の軌道に沿ってこれを測るが、軌道は細い線で、そのあいだには広い空白がある。ネットワークは軌道上の粗度と周囲のデータとの関係を学び、その空白を埋める。結果は地域気候モデル RACMO の粗度マップと比べて評価する。動くかどうかだけでなく、すでにあるものに何かを付け加えられるかが問いになる。
 
 より厳しいのは転移の試験である。モデルは西グリーンランドの K トランセクト、氷床上でも最も長く観測が続いてきた測線のひとつで学習し、次の段階では北西端のチューレ周辺で使う。そこでは表面も気候もデータの性質も異なる。学習した場所でしか働かないモデルは参照表と変わらない。このドメインシフトのもとでどれだけ性能が落ちるかが、いちばん知りたい結果である。`
+        },
+        {
+          title:'保健レジスターの合成タイムライン',
+          tags:['PyTorch','時間を考慮した GPT','制約付きデコーディング','合成医療データ',
+                'メンバーシップ推論・Anonymeter','DP-SGD','GDPR','NHG・2026'],
+          body:`連結された国の保健レジスターから患者の生涯にわたる履歴を学習し、同じパターンで生きる新しい合成の人物を書き出す生成 Transformer。学習は統計機関の安全な研究環境の中で行う。どの診断が、どの順序で、どの種類の機関で、どれだけの間隔で現れ、履歴がどう終わるか。合成された人物はすべて元の 14 のソーステーブルとまったく同じ形式で書き戻されるので、出力は問い合わせるモデルではなくデータセットになる。合成の人物を診断や事故といった共通の出来事でそろえ、そこから先を追うこともでき、それは出力を実際のレジスターと照らし合わせる方法のひとつにもなっている。
+
+一人ひとりが一本のトークン列になる。ヘッダー、日付つきの受診、開いて閉じる期間、そして終わり。改善の大半はモデルの大きさではなく、この表現から来た。時間は間隔として書き、期間はコードを繰り返さずに一つのトークンで閉じ、すべての注意層が任意の二つの出来事のあいだの日数を知っている。だから「最後の化学療法は 12 日前」は、モデルにとって計算ではなく参照になる。生成は、復号に使うのと同じ文法と、データから掘り出した例外のない規則で制約されるので、合成された人物はすべて有効な行になる。死亡のあとには何も起きず、出生前の出来事もない。いちばん重要なバグ、たとえば観察期間の端で出来事が急増する現象は、損失曲線には一度も現れなかった。出力をプロットしてはじめて見えた。
+
+合成データは匿名データと同じではない。生成モデルは実在の人を記憶しうるからである。そこでパイプラインは、公開を検討する前に自分の出力を攻撃する。完全一致の検出、モデルの損失に対するメンバーシップ推論、ホールドアウトとの最近傍距離の比較、Anonymeter 型の特定・連結・推論攻撃、そして仕込んだ罠のレコードが漏れるかどうかの確認。人単位でクリッピングした差分プライバシーでの学習も選べる。環境の外に出るのは集計レポートだけで、モデルのチェックポイントは個人データとして扱う。公開はスクリプトが決めるのではなく、データ所有者との判断で決まる。`
         },
         {
           title:'画像分類器への敵対的攻撃',
@@ -1829,6 +1816,32 @@ if (!reduced) gsap.from('.contact > *',
     sheet.classList.add('on');
     el('.sheet-close').focus({ preventScroll:true });
   }
+
+  function openJob(){
+    const J = active().job;
+    idx.textContent  = J.rail;
+    head.textContent = J.title;
+    thumb.style.background = '#6C82B8';
+    tags.innerHTML = J.tags.map(t => `<li>${t}</li>`).join('');
+    repo.classList.remove('on');
+    body.innerHTML = String(J.body).trim().split(/\n\s*\n/)
+      .map(p => `<p>${p.trim()}</p>`).join('');
+    body.scrollTop = 0;
+    if (openRow){
+      openRow.classList.remove('open');
+      openRow.closest('li').classList.remove('is-open');
+      openRow = null;
+    }
+    sheet.classList.add('on');
+    el('.sheet-close').focus({ preventScroll:true });
+  }
+  /* on #meta rather than the button, since the header is rebuilt when
+     the language changes */
+  document.getElementById('meta').addEventListener('click', e => {
+    if (!e.target.closest('[data-job]')) return;
+    e.stopPropagation();
+    openJob();
+  });
 
   document.getElementById('contactBtn').addEventListener('click', e => {
     e.stopPropagation();      /* or the window listener shuts it again */
